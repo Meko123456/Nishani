@@ -46,7 +46,7 @@ platform renders it natively (Compose `AnnotatedString`, SwiftUI `Text`).
 
 ## Tech
 
-- Gradle 9.9.3 · AGP 9.5.3 · Kotlin 2.4.21 · Compose BOM 2026.11.01
+- Gradle 9.9.3 · AGP 9.5.3 · Kotlin 2.5.0 · Compose BOM 2026.11.01
 - compileSdk 37.1 · targetSdk 37 · minSdk 26 · iOS 16+
 - kotlinx-serialization for note persistence
 
